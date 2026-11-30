@@ -103,7 +103,7 @@
     "deal_id": 11631,
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
-    "title": "25% Reduction on 5K-25K Challenge Pricing",
+    "title": "25% Reduction on 5K-25K Challenge Pricing (code PFD)",
     "event": "Easter",
     "offer_type": "coupon",
     "scope": [
@@ -111,7 +111,7 @@
     ],
     "discount_value": "25%",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "date_published": "2026-04-03",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-25-off-5k-25k-easter/",
