@@ -2,7 +2,7 @@
 
 Explore Easter prop firm deals and discount codes from 18 proprietary trading firms, with 25 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of November 2026, the biggest verified Easter discount codes in the 2026 season are 90% OFF with code PFD at Phidias Propfirm, 60% OFF with code PFD at Earn2Trade, 50% OFF with code CSV at Goat Funded Trader, 40% OFF with code PFD at FundingTraders, and 25% OFF with code PFD at ThinkCapital.
+As of December 2026, the biggest verified Easter discount codes in the 2026 season are 90% OFF with code PFD at Phidias Propfirm, 60% OFF with code PFD at Earn2Trade, 50% OFF with code CSV at Goat Funded Trader, 40% OFF with code PFD at FundingTraders, and 25% OFF with code PFD at ThinkCapital.
 
 ## Prop Firms with the Highest Easter Discounts 2026
 
