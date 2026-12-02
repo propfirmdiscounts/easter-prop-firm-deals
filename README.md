@@ -9,8 +9,8 @@ As of December 2026, the biggest verified Easter discount codes in the 2026 seas
 | # | Prop firm | Exclusive code | Code discount (Standing) | Latest Easter deal | Deal link | Expires | Firm page |
 |---|---|---|---|---|---|---|---|
 | 1 | Phidias Propfirm | PFD | 90% | 90% Off First Month and 60% Off Renewals for Fundamental and Swing Evaluations (code PFD) | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-90-off-60-off-evaluations/) | Ended | [Phidias Propfirm Page](https://propfirmdiscount.com/prop-firm/phidias-propfirm/) |
-| 2 | FundingTraders | PFD | 40% | Easter Evaluation Discount: 40% Off & Buy 1 Get 1 Free (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/funding-traders-easter-40-bogo-promotion/) | Ended | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
-| 3 | Earn2Trade | PFD | 60% | 60% Off Evaluation Accounts and Discounted Resets (code PFD) | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-60-off-easter-sale/) | Ended | [Earn2Trade Page](https://propfirmdiscount.com/prop-firm/earn2trade/) |
+| 2 | Earn2Trade | PFD | 60% | 60% Off Evaluation Accounts and Discounted Resets (code PFD) | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-60-off-easter-sale/) | Ended | [Earn2Trade Page](https://propfirmdiscount.com/prop-firm/earn2trade/) |
+| 3 | FundingTraders | PFD | 40% | Easter Evaluation Discount: 40% Off & Buy 1 Get 1 Free (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/funding-traders-easter-40-bogo-promotion/) | Ended | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
 | 4 | Goat Funded Trader | CSV | 50% | Easter Promotion: 50% Off All Evaluation Accounts (code CSV) | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-easter-50-off/) | Ended | [Goat Funded Trader Page](https://propfirmdiscount.com/prop-firm/goat-funded-trader/) |
 | 5 | QT Funded | PFDDEAL | 50% | 45% Off Evaluation Cost, 100% Refund and Bonus Account | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-45-off-refund-instant-account/) | Ended | [QT Funded Page](https://propfirmdiscount.com/prop-firm/qt-funded/) |
 | 6 | ThinkCapital | PFD | 25% | 25% Reduction on 5K-25K Challenge Pricing (code PFD) | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-25-off-5k-25k-easter/) | Ended | [ThinkCapital Page](https://propfirmdiscount.com/prop-firm/thinkcapital/) |
@@ -43,11 +43,11 @@ This repository includes Easter-tagged deals from firms with a verified standing
 
 **Do these firms have discount codes?**
 
-Yes. Every one of the 18 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 90% off with code PFD at Phidias Propfirm. The code is separate from the Easter offer itself: the offer belongs to the campaign, the code works whatever the season.
+Yes. Every one of the 18 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 80% off with code PFD at Phidias Propfirm. The code is separate from the Easter offer itself: the offer belongs to the campaign, the code works whatever the season.
 
 **How much is off?**
 
-The newest deal is 45% off. Standing discount codes among these firms run 90% off, and every deal in the history below states its own figure.
+The newest deal is 45% off. Standing discount codes among these firms run 80% off, and every deal in the history below states its own figure.
 
 ---
 
